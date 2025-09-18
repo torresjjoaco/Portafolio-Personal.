@@ -1,0 +1,123 @@
+<!--Inicio de código-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color:#002d5c;">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#welcome-section">
+      <img src="https://i.pinimg.com/736x/d0/24/e5/d024e5f233c2dc683fcc94edbf8c96a6.jpg" alt="Mi foto" style="width:40px; height:40px; border-radius:50%; margin-right:10px;">
+      Portafolio
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#welcome-section">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--Página principal-->
+<section id="welcome-section" class="d-flex justify-content-center align-items-center text-center">
+  <div class="overlay-content">
+    <h1>¡Portafolio de Joaquin Torres!</h1>
+    <p>Acá se puede ver los trabajos que realicé. Hecho desde Argentina, mezclando fútbol e informática.</p>
+    <button id="toggle-projects" class="btn btn-warning mt-3">Mostrar/Ocultar Proyectos</button>
+  </div>
+</section>
+<!--Los proyectos que realicé en FreeCodeCamp-->
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Mis proyectos</h2>
+    <div class="row">
+        
+        <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="https://i.scdn.co/image/ab67616d0000b2736ba6b39f4ccfec578e3b1afe" class="card-img-top" alt="Formulario de hinchas" style="max-height:200px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Formulario de hinchas</h5>
+            <a href="https://codepen.io/tu_usuario/full/ejemplo2" target="_blank" class="btn btn-primary">Ver proyecto</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="https://ca-times.brightspotcdn.com/dims4/default/d2e6bad/2147483647/strip/true/crop/3214x2143+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fb6%2F0d%2Fbd08b81c236feda42cce4b40bef3%2Fdf9a0420660f4239b8ea62dc069dfaa5" class="card-img-top" alt="Página tributo a Messi" style="max-height:200px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Página tributo a Messi</h5>
+            <a href="https://codepen.io/tu_usuario/full/ejemplo" target="_blank" class="btn btn-primary">Ver proyecto</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="https://www.aciprensa.com/imagespp/papa-francisco-camiseta-san-lorenzo-de-almagro-30072024.jpg?w=672&h=448" class="card-img-top" alt="La Historia de San Lorenzo" style="max-height:200px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">La Historia de San Lorenzo</h5>
+            <a href="https://codepen.io/tu_usuario/full/ejemplo2" target="_blank" class="btn btn-primary">Ver proyecto</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="https://contenidos1.sanlorenzo.com.ar/img/noticias/2025/gr/01-22_1737518193.jpg" class="card-img-top" alt="Nueva vestimenta de San Lorenzo" style="max-height:200px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Nueva vestimenta de San Lorenzo</h5>
+            <a href="https://codepen.io/tu_usuario/full/ejemplo2" target="_blank" class="btn btn-primary">Ver proyecto</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!--Metodos de comunicación (Redes sociales).-->
+<footer id="contacto" class="text-center p-4" style="background-color:#5083b3;">
+  <p>Contactá conmigo en:</p>
+  <a id="profile-link" href="https://github.com/torresjjoaco" target="_blank" class="d-block">GitHub</a>
+  <a id="profile-link" href="https://www.instagram.com/torresjjoaco_" target="_blank" class="d-block">Instagram</a>
+  <a id="profile-link" href="https://x.com/torresjjoaco" target="_blank" class="d-block">Twitter</a>
+  <button class="btn btn-light mt-3" data-bs-toggle="modal" data-bs-target="#contactModal">Más info de contacto</button>
+</footer>
+<!--Más información (Gmail y ubicación)-->
+<div class="modal fade" id="contactModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Contacto</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Email: torresjjoaco@gmail.com</p>
+        <p>Ubicación: Argentina</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+$(document).ready(function(){
+  $("#toggle-projects").click(function(){
+    $("#projects").slideToggle();
+  });
+});
+</script>
+</body>
+</html>
